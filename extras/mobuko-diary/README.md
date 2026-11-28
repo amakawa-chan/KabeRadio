@@ -29,3 +29,4 @@ X（@kaberadi_mobuko）に投稿するモブ子の「業務日誌」と「日常
 - 2026-11-28（日誌・朝）「こうして深夜の壁打ちは終わらない」 — diary/2026-11-28_koushite-shinya-no-kabeuchi-wa-owaranai/
 - 2026-11-28（つぶやき）文房具店でクリスマスカード選び — tweets/2026-11-28_stationery-christmas-cards-noon/
 - 2026-11-28（日誌・夕）「自分のキャラクターがスタンプになった」 — diary/2026-11-28_line-stickers-vol1-complete/
+- 2026-11-29（日誌・朝）「なんか今日、違わない？」 — diary/2026-11-29_nanka-kyou-chigawanai/
