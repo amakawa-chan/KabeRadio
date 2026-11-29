@@ -5,10 +5,6 @@
 - 台本別の画像制作は [壁ラジのサムネイル・エンドカード生成ルール](docs/thumbnail-and-endcard-generation-v1.md) を参照する。
 - 完成したキャラクター立ち絵は本人らしさの参照に使う。表情・視線・顔の向き・ポーズ・画角は、台本の会話に合わせて新しく指定する。
 
-## YouTube本編の投稿
-
-通常は手動で投稿する。ユーザーから自動投稿を依頼された場合は、[放送局への公開引き継ぎ](docs/station-publication-handoff.md)の自動投稿ルールに従い、話数と「壁ラジ」プレイリストを確認してから本編を送信する。
-
 ## アーカイブス台本のGitHub保存
 
 2026-10-24のユーザー指定により、壁ラジアーカイブス台本の作成依頼は原則としてGitHub既定ブランチへの保存（commit/push）まで含む。毎回の追加確認は不要。「ローカルのみ」「pushしない」等の明示指定があれば優先する。
@@ -25,3 +21,7 @@
 
 - スクリプトは `publication.json` が公開を示す場合だけ `false → true` へ更新する（YouTubeは `actualPrivacy: public`、または `private` でも `publishAt` が過去。Spotifyは `status: published`）。
 - 逆向きの不一致（production が `true` で publication が非公開）はスクリプトでは自動修正せず、警告として人が確認する。
+
+## YouTube本編の投稿
+
+通常は手動で投稿する。ユーザーから自動投稿を依頼された場合は、[放送局への公開引き継ぎ](docs/station-publication-handoff.md)の自動投稿ルールに従い、話数と「壁ラジ」プレイリストを確認してから本編を送信する。
