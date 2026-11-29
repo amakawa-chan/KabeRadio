@@ -1,6 +1,19 @@
 window.EPISODE_INDEX = [
  {
   "schemaVersion": 1,
+  "episodeKey": "boundary-of-peel",
+  "episodeNumber": null,
+  "title": "皮の境界",
+  "description": "野菜や果物の皮はどこまでが皮なのか、ちょっと壁打ちしたかっただけなのに、モブ子が植物学の講義を始めました。",
+  "prText": "にんじんの皮について聞かれたので、桃やスイカの構造まで説明してしまいました。壁打ちのつもりだったそうです。私、少し喋りすぎたかもしれません。",
+  "introAudio": null,
+  "youtubeUrl": "https://www.youtube.com/watch?v=L0OLdcAwKug",
+  "spotifyUrl": null,
+  "noteUrl": "https://amakawa-chan.github.io/KabeRadio/notes/boundary-of-peel/",
+  "publishedAt": "2026-11-29T01:38:16.649675+00:00"
+ },
+ {
+  "schemaVersion": 1,
   "episodeKey": "metal-band-dragon",
   "episodeNumber": null,
   "title": "メタルバンドが新種のドラゴンに？？",
