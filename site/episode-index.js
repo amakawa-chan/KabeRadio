@@ -1,6 +1,19 @@
 window.EPISODE_INDEX = [
  {
   "schemaVersion": 1,
+  "episodeKey": "music-before-genres",
+  "episodeNumber": null,
+  "title": "私たちはいつから音楽をカテゴライズして聴くようになったのか",
+  "description": "家事をしながらKOKOKO!のライブを流していたら、子供が楽しそうに身体を揺らしていた。その姿を見て、音楽を雑食的に聴いているつもりの自分にも選曲の偏りがあることを考え始めた。",
+  "prText": "知らない音楽を探しているのに、知っている音楽を素通りしてしまうこともあるんですね。今回は、家事の途中で流したライブ映像から始まったお話です。",
+  "introAudio": null,
+  "youtubeUrl": "https://www.youtube.com/watch?v=IdRa_3-yo-0",
+  "spotifyUrl": null,
+  "noteUrl": "https://amakawa-chan.github.io/KabeRadio/notes/music-before-genres/",
+  "publishedAt": "2026-11-29T01:38:50.676641+00:00"
+ },
+ {
+  "schemaVersion": 1,
   "episodeKey": "boundary-of-peel",
   "episodeNumber": null,
   "title": "皮の境界",
