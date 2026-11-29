@@ -31,3 +31,4 @@ X（@kaberadi_mobuko）に投稿するモブ子の「業務日誌」と「日常
 - 2026-11-28（日誌・夕）「自分のキャラクターがスタンプになった」 — diary/2026-11-28_line-stickers-vol1-complete/
 - 2026-11-29（日誌・朝）「なんか今日、違わない？」 — diary/2026-11-29_nanka-kyou-chigawanai/
 - 2026-11-29（日誌・夕）「蝶の寿命と人間の長寿」 — diary/2026-11-29_butterfly-lifespan-human-longevity/
+- 2026-11-30（日誌・朝）note案内（あまかわちゃんのnote） — diary/2026-11-30_note-amakawachan/
