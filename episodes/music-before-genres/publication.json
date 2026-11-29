@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 2,
+  "status": "uploaded",
+  "generation": {
+    "status": "generated",
+    "video": "youtube.mp4",
+    "sha256": "cf3b266f0b0beb4cb1487de8374b97e69ea13dfdf651f2093233c008439465d0",
+    "generatedAt": "2026-11-29T01:34:36.132321+00:00",
+    "sourceSha256": "410afae1fc05035d6e2474b2f036c1cd136cc7eee0c64cc80ecee525de0169a0",
+    "scriptSha256": "410afae1fc05035d6e2474b2f036c1cd136cc7eee0c64cc80ecee525de0169a0",
+    "sourceMatchesGitHub": true
+  },
+  "youtube": {
+    "videoId": "IdRa_3-yo-0",
+    "url": "https://www.youtube.com/watch?v=IdRa_3-yo-0",
+    "actualPrivacy": "public",
+    "status": "uploaded",
+    "uploadedAt": "2026-11-29T01:38:50.676641+00:00",
+    "sha256": "cf3b266f0b0beb4cb1487de8374b97e69ea13dfdf651f2093233c008439465d0",
+    "verification": "upload-record-only"
+  },
+  "updatedAt": "2026-11-29T01:40:16.634831+00:00"
+}
