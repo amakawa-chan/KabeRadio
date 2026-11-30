@@ -33,3 +33,4 @@ X（@kaberadi_mobuko）に投稿するモブ子の「業務日誌」と「日常
 - 2026-11-29（日誌・夕）「蝶の寿命と人間の長寿」 — diary/2026-11-29_butterfly-lifespan-human-longevity/
 - 2026-11-30（日誌・朝）note案内（あまかわちゃんのnote） — diary/2026-11-30_note-amakawachan/
 - 2026-11-30（つぶやき）八百屋さんでみかん — tweets/2026-11-30_mikan-greengrocer-noon/
+- 2026-11-30（つぶやき・追加試作）本屋さんで来年の手帳選び — tweets/2026-11-30_planner-bookstore-noon-extra/
