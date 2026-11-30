@@ -35,3 +35,4 @@ X（@kaberadi_mobuko）に投稿するモブ子の「業務日誌」と「日常
 - 2026-11-30（つぶやき）八百屋さんでみかん — tweets/2026-11-30_mikan-greengrocer-noon/
 - 2026-11-30（つぶやき・追加試作）本屋さんで来年の手帳選び — tweets/2026-11-30_planner-bookstore-noon-extra/
 - 2026-11-30（日誌・夕）放送局の機能紹介 — diary/2026-11-30_station-site-features/
+- 2026-12-01（日誌・朝）LINEスタンプ一覧案内 — diary/2026-12-01_line-stickers-list/
