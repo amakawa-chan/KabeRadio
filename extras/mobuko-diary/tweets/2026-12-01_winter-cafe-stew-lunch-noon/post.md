@@ -3,7 +3,7 @@
 - 日付: 2026-12-01（火）
 - 種別: 日常つぶやき
 - シーン: 火曜日のお昼、小さなカフェの窓辺の席で湯気の立つクリームシチューとパンのランチ（初冬、窓の外は冬景色）
-- 画像: mobuko_winter_cafe_stew_lunch_noon.png（推しとして仮採用 = cand1.webp。ユーザーが反応で別の候補を選んだ場合は配信側で差し替える。生成タスク 2084341950226013749、seed 7335025192906735、1,200クレジット、batchSize=4、LoRA2本各0.7＝ukatu＋モブ子キャラLoRA）
+- 画像: mobuko_winter_cafe_stew_lunch_noon.png（採用確定 = cand1.webp。ユーザーの👍反応で採用。生成タスク 2084341950226013749、seed 7335025192906735、1,200クレジット、batchSize=4、LoRA2本各0.7＝ukatu＋モブ子キャラLoRA）
 - ハッシュタグ: #壁ラジ #ポッドキャスト #PixAI #お昼ごはん
 - X投稿: （リンク未確認。分かったらここに追記）
 
@@ -14,7 +14,7 @@
 
 ## おまけ写真
 
-生成候補4枚を、おまけ写真として併せて保管します。採用（仮）は cand1（= mobuko_winter_cafe_stew_lunch_noon.png）です。
+生成候補4枚を、おまけ写真として併せて保管します。採用は cand1（= mobuko_winter_cafe_stew_lunch_noon.png）です。
 
 ![おまけ写真1](cand1.png)
 ![おまけ写真2](cand2.png)
