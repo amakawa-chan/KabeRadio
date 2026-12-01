@@ -38,3 +38,4 @@ X（@kaberadi_mobuko）に投稿するモブ子の「業務日誌」と「日常
 - 2026-12-01（日誌・朝）LINEスタンプ一覧案内 — diary/2026-12-01_line-stickers-list/
 - 2026-12-01（つぶやき）カフェ窓辺でクリームシチュー — tweets/2026-12-01_winter-cafe-stew-lunch-noon/
 - 2026-12-01（日誌・夕）忘れる自由を失いつつあるのか？ — diary/2026-12-01_freedom-to-forget/
+- 2026-12-02（日誌・朝）サンタを着たのに誰も突っ込まなかった — diary/2026-12-02_santa-without-reactions/
