@@ -1,5 +1,9 @@
 # 制作ノート
 
+- [布一枚の最適解 ― バスタオルを捨てた日 ―](https://amakawa-chan.github.io/KabeRadio/notes/one-cloth-optimal-solution/)
+
+- [先人たちのプロダクトデザイン](https://amakawa-chan.github.io/KabeRadio/notes/design-wisdom-of-our-ancestors/)
+
 - [皮の境界](https://amakawa-chan.github.io/KabeRadio/notes/boundary-of-peel/)
 
 - [私たちはいつから音楽をカテゴライズして聴くようになったのか](https://amakawa-chan.github.io/KabeRadio/notes/music-before-genres/)
