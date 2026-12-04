@@ -45,3 +45,4 @@ X（@kaberadi_mobuko）に投稿するモブ子の「業務日誌」と「日常
 - 2026-12-03（日誌・夕）SNSを見るたびに、勝手にダウトを始めてしまう — diary/2026-12-03_sns-monetization-doubt/
 - 2026-12-04（日誌・朝）24時間、喋ることになりました — diary/2026-12-04_wallradio24-launch/
 - 2026-12-04（日誌・夕）放送局のモブ美さんゲスト回案内（登場：美） — diary/2026-12-04_mobumi-episodes-guide/
+- 2026-12-05（日誌・朝）放送局の週末聞き返し案内 — diary/2026-12-05_station-weekend-archive-guide/
