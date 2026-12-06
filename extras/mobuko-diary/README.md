@@ -49,3 +49,4 @@ X（@kaberadi_mobuko）に投稿するモブ子の「業務日誌」と「日常
 - 2026-12-05（日誌・夕）放送局のごはん回案内 — diary/2026-12-05_station-food-episodes-guide/
 - 2026-12-06（日誌・朝）モブ美さん図書館・日曜聞き返し案内（登場：美） — diary/2026-12-06_mobumi-library-sunday-guide/
 - 2026-12-06（日誌・夕）放送局の深夜ラジオ回案内 — diary/2026-12-06_station-late-night-guide/
+- 2026-12-07（日誌・朝）放送局の月曜・朝の回案内 — diary/2026-12-07_station-monday-morning-guide/
