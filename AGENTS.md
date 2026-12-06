@@ -15,10 +15,6 @@
 - リモートの保存コミットとファイルを確認して完了報告する。PRのみの場合は既定ブランチ未反映と明記する。
 - 音声生成・レンダー・投稿・予約公開はこの保存依頼には含まない。
 
-## 生成後の素材保管
-
-現行の生成に参照する素材は制作機に残し、役目を終えた生成物は同期・復元確認のうえでiCloudの保管領域へ退避する。詳細は[壁ラジの生成物保管](docs/generated-artifact-retention-v1.md)。投稿用Deliveryと台本のGitHub保存は変更しない。
-
 ## 公開状態の同期
 
 公開状態の正本は各Episodeの `publication.json`（アップロード側が記録する）。`production.json` の `publish` は作成時の初期値 `false` のままでは実態とズレるため、公開を確認したら `tools/sync_publish_status.py` を実行し、`production.json.publish` の同期を同じコミットに含めること。
