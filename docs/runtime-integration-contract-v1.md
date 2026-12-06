@@ -178,7 +178,7 @@ Delivery directoryへコピーするのは投稿に必要な次の5ファイル�
 - `spotify-description.txt`
 - `youtube-description.txt`
 
-`master.wav`、`clips/`、`manifest.json`、`source.md`、一時ファイルはArchive側だけに保持します。
+`master.wav`、`clips/`、`manifest.json`、`source.md`、一時ファイルはDeliveryへコピーしません。制作・再Deliveryで必要な間はローカルArchiveで保持します。制作が終わって参照がなくなった生成物は、Deliveryとは別に[壁ラジの生成物保管](generated-artifact-retention-v1.md)の手順で保管します。
 
 ## 変更時のルール
 
