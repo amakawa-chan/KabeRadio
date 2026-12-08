@@ -53,3 +53,4 @@ X（@kaberadi_mobuko）に投稿するモブ子の「業務日誌」と「日常
 - 2026-12-07（日誌・夕）どうして趣味はプロジェクト化してしまうのか（二周目・登場：美） — diary/2026-12-07_mobumi-guest-why-everything-becomes-project/
 - 2026-12-08（日誌・朝）意志ある暴走（二周目） — diary/2026-12-08_intentional-rampage/
 - 2026-12-08（日誌・夕）初音ミクがいかに革命的希望であったか（二周目） — diary/2026-12-08_hatsune-miku-revolutionary-hope/
+- 2026-12-09（日誌・朝）モブ美の監査室（二周目・登場：美） — diary/2026-12-09_mobumi-audit-room/
