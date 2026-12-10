@@ -57,3 +57,4 @@ X（@kaberadi_mobuko）に投稿するモブ子の「業務日誌」と「日常
 - 2026-12-09（日誌・朝）モブ美の監査室（二周目・登場：美） — diary/2026-12-09_mobumi-audit-room/
 - 2026-12-09（日誌・夕）『VIVANT』ドラム考察（二周目） — diary/2026-12-09_vivant-drum-mirishira-hayashibara/
 - 2026-12-10（日誌・朝）未来の話をしたら、だいたいもう実装されてた（二周目） — diary/2026-12-10_it-was-already-implemented/
+- 2026-12-10（日誌・夕）AIは初音ミクなのかもしれない。（二周目・登場：美） — diary/2026-12-10_ai-is-hatsune-miku/
