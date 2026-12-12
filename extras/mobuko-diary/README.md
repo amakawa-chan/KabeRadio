@@ -63,3 +63,4 @@ X（@kaberadi_mobuko）に投稿するモブ子の「業務日誌」と「日常
 - 2026-12-11（日誌・朝）焼きそばは主食なのか、おかずなのか？（二周目） — diary/2026-12-11_yakisoba-main-or-side/
 - 2026-12-11（日誌・夕）電話が嫌いな私が、会社に休みの連絡をするためにトーストを焼く話（二周目） — diary/2026-12-11_phone-call-toast-deadline/
 - 2026-12-12（日誌・朝）サウナで脳内にテクノを流している話（二周目） — diary/2026-12-12_sauna-brain-techno/
+- 2026-12-12（日誌・夕）チープカシオの回 — diary/2026-12-12_cant-tell-people-about-my-casio/
