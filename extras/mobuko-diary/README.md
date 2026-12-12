@@ -41,6 +41,8 @@ X（@kaberadi_mobuko）に投稿するモブ子の「業務日誌」と「日常
 - 2026-12-02（日誌・朝）サンタを着たのに誰も突っ込まなかった — diary/2026-12-02_santa-without-reactions/
 - 2026-12-02（つぶやき）本屋さんで来年の手帳選び — tweets/2026-12-02_bookstore-planner-noon/
 - 2026-12-10（つぶやき）商店街のたい焼き屋さんで焼きたて — tweets/2026-12-10_taiyaki-shop-noon/
+- 2026-12-11（つぶやき）小さな手芸屋さんで深い赤の毛糸 — tweets/2026-12-11_yarn-shop-noon/
+- 2026-12-12（つぶやき）土曜日の冬のマーケットを振り返って — tweets/2026-12-12_winter-market-walk-noon/
 - 2026-12-02（日誌・夕）速さを手に入れたあまかわちゃん — diary/2026-12-02_speed-acquired-amakawachan/
 - 2026-12-03（日誌・朝）壁ラジストア開発会議（登場：美） — diary/2026-12-03_merch-ideas-keep-growing/
 - 2026-12-03（日誌・夕）SNSを見るたびに、勝手にダウトを始めてしまう — diary/2026-12-03_sns-monetization-doubt/
