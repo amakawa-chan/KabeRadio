@@ -65,3 +65,4 @@ X（@kaberadi_mobuko）に投稿するモブ子の「業務日誌」と「日常
 - 2026-12-12（日誌・朝）サウナで脳内にテクノを流している話（二周目） — diary/2026-12-12_sauna-brain-techno/
 - 2026-12-12（日誌・夕）チープカシオの回 — diary/2026-12-12_cant-tell-people-about-my-casio/
 - 2026-12-13（日誌・朝）熱性けいれんで救急車を呼んだ日（二周目） — diary/2026-12-13_febrile-seizure-kitchen-fire/
+- 2026-12-13（日誌・夕）定食の呪い（二周目・登場：美） — diary/2026-12-13_teishoku-curse/
