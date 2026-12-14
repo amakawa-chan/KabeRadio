@@ -67,3 +67,4 @@ X（@kaberadi_mobuko）に投稿するモブ子の「業務日誌」と「日常
 - 2026-12-13（日誌・朝）熱性けいれんで救急車を呼んだ日（二周目） — diary/2026-12-13_febrile-seizure-kitchen-fire/
 - 2026-12-13（日誌・夕）定食の呪い（二周目・登場：美） — diary/2026-12-13_teishoku-curse/
 - 2026-12-14（日誌・朝）歴史の観測は、小銭稼ぎから始まる。（二周目） — diary/2026-12-14_history-begins-with-pocket-change/
+- 2026-12-14（日誌・夕）日常生活にも装備マイセットが必要だと思う（二周目） — diary/2026-12-14_daily-gear-presets/
