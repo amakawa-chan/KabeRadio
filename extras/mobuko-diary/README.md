@@ -70,3 +70,4 @@ X（@kaberadi_mobuko）に投稿するモブ子の「業務日誌」と「日常
 - 2026-12-14（日誌・夕）日常生活にも装備マイセットが必要だと思う（二周目） — diary/2026-12-14_daily-gear-presets/
 - 2026-12-15（日誌・朝）AIプロジェクト監査・ワンマン社長疑惑（二周目・登場：美） — diary/2026-12-15_ai-project-audit-one-man-company/
 - 2026-12-15（日誌・夕）たこ焼きは朝ごはんになりえるのか（二周目） — diary/2026-12-15_takoyaki-breakfast/
+- 2026-12-16（日誌・朝）ずっとラジオを聞いてきたら、気づけば自分用のラジオを作っていた（二周目） — diary/2026-12-16_kept-listening-made-my-own-radio/
