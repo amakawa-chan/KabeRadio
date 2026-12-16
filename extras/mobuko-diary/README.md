@@ -72,3 +72,4 @@ X（@kaberadi_mobuko）に投稿するモブ子の「業務日誌」と「日常
 - 2026-12-15（日誌・夕）たこ焼きは朝ごはんになりえるのか（二周目） — diary/2026-12-15_takoyaki-breakfast/
 - 2026-12-16（日誌・朝）ずっとラジオを聞いてきたら、気づけば自分用のラジオを作っていた（二周目） — diary/2026-12-16_kept-listening-made-my-own-radio/
 - 2026-12-16（日誌・夕）おっさんとセンベロ行く服が一番むずい — diary/2026-12-16_senbero-outfit-is-hard/
+- 2026-12-17（日誌・朝）インフルエンザの異常行動（二周目） — diary/2026-12-17_influenza-abnormal-behavior/
