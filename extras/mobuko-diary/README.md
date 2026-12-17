@@ -74,3 +74,4 @@ X（@kaberadi_mobuko）に投稿するモブ子の「業務日誌」と「日常
 - 2026-12-16（日誌・夕）おっさんとセンベロ行く服が一番むずい — diary/2026-12-16_senbero-outfit-is-hard/
 - 2026-12-17（日誌・朝）インフルエンザの異常行動（二周目） — diary/2026-12-17_influenza-abnormal-behavior/
 - 2026-12-17（つぶやき）きつねうどんのお昼 — tweets/2026-12-17_kitsune-udon-lunch-noon/
+- 2026-12-17（日誌・夕）シャツとパンツ、1日3セットいるよね？（二周目） — diary/2026-12-17_three-sets-a-day/
