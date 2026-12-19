@@ -1,5 +1,7 @@
 # 制作ノート
 
+- [オリジナリティを煮込んでいたら、ただの趣味だった](https://amakawa-chan.github.io/KabeRadio/notes/originality-stew/)
+
 - [好きなものが広がってほしいのに、広がってほしくない](https://amakawa-chan.github.io/KabeRadio/notes/troublesome-fan-reincarnation/)
 
 - [皮の境界](https://amakawa-chan.github.io/KabeRadio/notes/boundary-of-peel/)
