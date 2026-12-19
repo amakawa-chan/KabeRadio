@@ -1,5 +1,7 @@
 # EPISODES
 
+- [AIにオリジナリティはあるのか？ 〜スーパーの惣菜から考える創作の自由〜](originality-stew/)
+
 - [人はなぜ、好きなものに熱中すると厄介おじさんに転生するのか](troublesome-fan-reincarnation/)
 
 壁ラジの正式Episode一覧です。
