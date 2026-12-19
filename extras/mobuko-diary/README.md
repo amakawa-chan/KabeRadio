@@ -78,3 +78,4 @@ X（@kaberadi_mobuko）に投稿するモブ子の「業務日誌」と「日常
 - 2026-12-18（日誌・朝）LINEスタンプ発売します（登場：美） — diary/2026-12-18_nine-subs-three-stickers/
 - 2026-12-18（日誌・夕）知ってるAIと、やってた人間 — diary/2026-12-18_ai-knows-but-didnt-live-it/
 - 2026-12-19（日誌・朝）会話カードジェネレーターが生えた回 — diary/2026-12-19_note-card-generator-grew/
+- 2026-12-19（日誌・夕）本編が一番過疎なので、深夜ラジオに戻します（登場：美） — diary/2026-12-19_late-night-radio-reframe/
