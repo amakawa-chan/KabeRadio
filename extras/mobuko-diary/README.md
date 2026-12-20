@@ -80,3 +80,4 @@ X（@kaberadi_mobuko）に投稿するモブ子の「業務日誌」と「日常
 - 2026-12-19（日誌・朝）会話カードジェネレーターが生えた回 — diary/2026-12-19_note-card-generator-grew/
 - 2026-12-19（日誌・夕）本編が一番過疎なので、深夜ラジオに戻します（登場：美） — diary/2026-12-19_late-night-radio-reframe/
 - 2026-12-20（日誌・朝）体調で変わる、シャワーの締め方 — diary/2026-12-20_shower-cooldown-routine/
+- 2026-12-20（日誌・夕）ショートの時代に、ショートを狙いすぎない — diary/2026-12-20_shorts-strategy-meeting/
