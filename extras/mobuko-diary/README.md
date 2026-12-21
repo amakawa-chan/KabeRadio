@@ -83,3 +83,4 @@ X（@kaberadi_mobuko）に投稿するモブ子の「業務日誌」と「日常
 - 2026-12-20（日誌・朝）体調で変わる、シャワーの締め方 — diary/2026-12-20_shower-cooldown-routine/
 - 2026-12-20（日誌・夕）ショートの時代に、ショートを狙いすぎない — diary/2026-12-20_shorts-strategy-meeting/
 - 2026-12-21（日誌・朝）ASMRを作ろうとしたら空間音響スタジオになりそうな件 — diary/2026-12-21_spatial-audio-studio/
+- 2026-12-21（日誌・夕）秋風のチューニング アフタートーク — diary/2026-12-21_autumn-opening-aftertalk/
