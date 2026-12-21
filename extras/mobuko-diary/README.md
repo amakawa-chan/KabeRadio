@@ -84,3 +84,4 @@ X（@kaberadi_mobuko）に投稿するモブ子の「業務日誌」と「日常
 - 2026-12-20（日誌・夕）ショートの時代に、ショートを狙いすぎない — diary/2026-12-20_shorts-strategy-meeting/
 - 2026-12-21（日誌・朝）ASMRを作ろうとしたら空間音響スタジオになりそうな件 — diary/2026-12-21_spatial-audio-studio/
 - 2026-12-21（日誌・夕）秋風のチューニング アフタートーク — diary/2026-12-21_autumn-opening-aftertalk/
+- 2026-12-22（日誌・朝）終わらない部室 — diary/2026-12-22_endless-clubroom/
