@@ -673,6 +673,7 @@
     if (ep.youtubeUrl) link(ep.youtubeUrl, 'YouTubeで聴く', 'yt');
     if (ep.spotifyUrl) link(ep.spotifyUrl, 'Spotifyで聴く', 'sp');
     if (ep.noteUrl) link(ep.noteUrl, '制作ノートを読む', 'nt');
+    if (typeof ep.transcriptUrl === 'string' && /^transcripts\/[A-Za-z0-9_-]+\/$/.test(ep.transcriptUrl)) link(ep.transcriptUrl, '台本を読む', 'nt');
     refreshPlayBtn();
     var panel = document.getElementById('crt-panel');
     if (panel) panel.scrollIntoView({ block: 'start' });

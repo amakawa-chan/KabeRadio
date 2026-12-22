@@ -1,0 +1,9 @@
+{
+  "music-before-genres": {
+    "videoId": "IdRa_3-yo-0",
+    "scriptSha256": "bf832aaffbbc635fba2caa8b4340fc43fd40172b87a6d998f16a72be23ed216b",
+    "renderScriptSha256": "410afae1fc05035d6e2474b2f036c1cd136cc7eee0c64cc80ecee525de0169a0",
+    "reviewedAt": "2026-12-23T04:45:00+09:00",
+    "reviewEvidence": "2026-12-23 public YouTube channel Videos list (#52) and episodes/music-before-genres/publication.json sourceMatchesGitHub=true; canonical script bytes match recorded scriptSha256 after removing trailing line breaks; generation and uploaded video SHA256 match. Receipt-based evidence, not an audio transcription."
+  }
+}
