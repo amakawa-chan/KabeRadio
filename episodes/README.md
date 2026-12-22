@@ -1,5 +1,7 @@
 # EPISODES
 
+- [総決算が終わったはずなんだけど](yearend-aftertalk-2026/)
+
 - [ミニPCを買っただけなのに。―2026年総決算](popn-pc-became-playground/)
 
 - [椅子が壊れたので、最適解を考え直す](chair-optimization/)
