@@ -24,6 +24,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 from generate_pr_intro import paired_intro_is_current, read_pair
+from build_transcripts import build_transcripts
 
 SITE_BASE = "https://amakawa-chan.github.io/KabeRadio"
 
@@ -90,7 +91,7 @@ def oembed_public(youtube_url):
 
 
 def episode_number(youtube_title, spotify_number):
-    match = re.match(r"^\s*【壁ラジ】\s*[#＃]([0-9]{1,9})(?![0-9])", youtube_title or "")
+    match = re.match(r"^\s*(?:【壁ラジ】\s*)?[#＃]([0-9]{1,9})(?![0-9])", youtube_title or "")
     if match and int(match[1]) > 0:
         return int(match[1])
     if re.fullmatch(r"[0-9]{1,9}", str(spotify_number)) and int(spotify_number) > 0:
@@ -98,7 +99,7 @@ def episode_number(youtube_title, spotify_number):
     return None
 
 
-def build(root):
+def build(root, transcript_verdicts=None):
     episodes_dir = root / "episodes"
     notes_dir = root / "notes"
     intros_dir = root / "site" / "intros"
@@ -141,6 +142,8 @@ def build(root):
             skipped.append((ep_dir.name, f"not public (actualPrivacy={privacy})"))
             continue
         verdict, youtube_title = oembed_public(youtube_url)
+        if transcript_verdicts is not None:
+            transcript_verdicts[ep_dir.name] = verdict
         if verdict is False:
             skipped.append((ep_dir.name, "oEmbed: not reachable as public"))
             continue
@@ -196,7 +199,10 @@ def main():
     args = ap.parse_args()
     root = Path(args.root) if args.root else Path(__file__).resolve().parents[2]
 
-    entries, skipped = build(root)
+    transcript_verdicts = {}
+    entries, skipped = build(root, transcript_verdicts)
+    transcript_count = build_transcripts(root, entries, transcript_verdicts, datetime.now(timezone.utc))
+    print(f"transcripts listed: {transcript_count}")
     payload = json.dumps(entries, ensure_ascii=False, indent=1)
     (root / "site" / "episode-index.json").write_text(payload + "\n", encoding="utf-8")
     (root / "site" / "episode-index.js").write_text(

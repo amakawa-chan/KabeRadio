@@ -14,6 +14,10 @@ on:
       - "episodes/**"
       - "site/intros/**"
       - "site/tools/*.py"
+      - "site/tools/transcript-publications.json"
+      - ".github/workflows/station-index.yml"
+  schedule:
+    - cron: '17 18 * * *'
   workflow_dispatch:
 
 permissions:
@@ -29,17 +33,22 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Transcript unit and entry point tests
+        run: python3 -m unittest discover -s site/tools -p 'test_transcripts.py' -v
+
       - name: Build episode index
+        env:
+          YT_PUBLIC_STATUS_API_KEY: ${{ secrets.YT_PUBLIC_STATUS_API_KEY }}
         run: python3 site/tools/build_episode_index.py
 
       - name: Commit if changed
         run: |
-          if git diff --quiet -- site/episode-index.json site/episode-index.js; then
+          git add -A -- site/episode-index.json site/episode-index.js site/transcripts
+          if git diff --cached --quiet -- site/episode-index.json site/episode-index.js site/transcripts; then
             echo "index unchanged"
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add site/episode-index.json site/episode-index.js
           git commit -m "放送局：エピソード索引を自動更新"
           git push
