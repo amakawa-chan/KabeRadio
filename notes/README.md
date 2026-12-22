@@ -1,5 +1,9 @@
 # 制作ノート
 
+- [ミニPCを買っただけなのに。](https://amakawa-chan.github.io/KabeRadio/notes/popn-pc-became-playground/)
+
+- [椅子が壊れたので、最適解を考え直す](https://amakawa-chan.github.io/KabeRadio/notes/chair-optimization/)
+
 - [オリジナリティを煮込んでいたら、ただの趣味だった](https://amakawa-chan.github.io/KabeRadio/notes/originality-stew/)
 
 - [好きなものが広がってほしいのに、広がってほしくない](https://amakawa-chan.github.io/KabeRadio/notes/troublesome-fan-reincarnation/)

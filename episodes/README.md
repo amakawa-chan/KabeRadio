@@ -1,5 +1,9 @@
 # EPISODES
 
+- [ミニPCを買っただけなのに。―2026年総決算](popn-pc-became-playground/)
+
+- [椅子が壊れたので、最適解を考え直す](chair-optimization/)
+
 - [AIにオリジナリティはあるのか？ 〜スーパーの惣菜から考える創作の自由〜](originality-stew/)
 
 - [人はなぜ、好きなものに熱中すると厄介おじさんに転生するのか](troublesome-fan-reincarnation/)
