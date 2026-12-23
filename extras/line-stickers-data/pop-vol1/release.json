@@ -3,7 +3,7 @@
   "status": "submission-ready-assets",
   "approved_on": "2026-09-28",
   "approval": "ユーザーが現行テイストを了承し、完成に進むことを指示",
-  "submission_status": "not-submitted",
+  "submission_status": "submitted-review-pending",
   "title_ja": "壁ラジPOP Vol.1",
   "description_ja": "モブ子・あまかわちゃん・モブ美の、ポップでにぎやかな日常スタンプ。あいさつ、連絡、相づちから3人でのお祝いまで、毎日の会話に使える40個です。",
   "title_en": "KabeRadio POP Vol.1",
@@ -219,5 +219,13 @@
       "sha256": "2f95ff943175e9a3503743d22d6dd34f57af265e71b8675946a97efaa1f004d7",
       "bytes": 9579
     }
-  ]
+  ],
+  "submission_date": "2026-12-23",
+  "creator_market_id": 50520317,
+  "store_url": null,
+  "release_mode": "manual",
+  "price_jpy_min": 190,
+  "ai_used": true,
+  "sold": false,
+  "published": false
 }

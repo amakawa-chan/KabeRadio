@@ -152,7 +152,14 @@
 方向で差別化する。
 
 
-## 次弾候補: 壁ラジPOP（仮）
+## 第4弾：壁ラジPOP Vol.1（審査待ち）
+
+- 40枚＋メイン画像・タブ画像。2026-12-23 LINE Creators Market 審査申請済み、審査待ち、手動販売開始。購入用URLは未発行。
+- 正式文言・キャラ： [README](line-stickers-data/pop-vol1/README.md)
+- 制作指示：[production-v2.json](line-stickers-data/pop-vol1/production-v2.json)、制作記録・原本・画像・修正プロンプト・入稿ZIPは同フォルダに保全済み。
+- [完成・申請履歴](line-stickers-data/pop-vol1/RELEASE.md)
+
+### 初期企画（履歴：以下は採用前の検討記録）
 
 ### コンセプト
 
@@ -225,7 +232,16 @@
 - 腹減った
 - またね
 
-この候補はまだ採用確定ではない。壁ラジVol.1 / Vol.2の全件復元後に重複確認する。
+上記は初期案の記録であり、現行採用文言は完成版のREADME・manifest・production-v2.jsonを正とする。
+
+---
+
+## 第5弾：合同会社壁ラジ・業務連絡編（審査待ち）
+
+- 40枚＋メイン画像・タブ画像。2026-12-23 LINE Creators Market 審査申請済み、審査待ち、手動販売開始。購入用URLは未発行。
+- 昭和の事務用品とレトロ漫画。業務連絡、進捗・確認、仕様・検収を中心とする制作会社モチーフ。
+- [正式文言一覧・制作方針](line-stickers-data/office-communications/README.md) / [制作台帳](line-stickers-data/office-communications/manifest.json)
+- 制作原本、加工済み全42枚、入稿ZIP、再利用用制作指示、検品資料は非公開の制作資産保管先に保存。販売開始前のため購入用URLは掲載しない。
 
 ---
 
@@ -244,7 +260,8 @@
 - [x] スクリーンショットAの40文言を復元
 - [ ] スクリーンショットBの低信頼文言を再確認し、40文言を確定
 - [ ] スクリーンショットA/BとVol.1/Vol.2の正式対応を確認
-- [ ] 壁ラジPOP（仮）40枚案を確定
-- [ ] 壁ラジPOP用manifestを新規作成
-- [ ] 各スタンプに `characters`（1人 / 2人 / 3人とキャラ名）を記録
-- [ ] 申請後はLINE STORE item情報と販売状態を追記
+- [x] 壁ラジPOP Vol.1 40枚案を確定
+- [x] 壁ラジPOP用manifestを作成
+- [x] 第4弾・第5弾の各スタンプに `characters` を記録
+- [x] 第4弾・第5弾 審査申請状態を追記
+- [ ] 販売開始確認後、実際のLINE STORE購入URLと販売状態を追記
