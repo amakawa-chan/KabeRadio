@@ -1,6 +1,6 @@
 # 壁ラジPOP Vol.1 — 完成版
 
-状態: 2026-09-28、ユーザー了承により現行40枚とmain・tabを完成版として確定。制作指示は production-v2.json、修正指示は corrections.json、制作記録は PRODUCTION.md。LINEへの申請は未実施。
+状態: 2026-09-28、ユーザー了承により現行40枚とmain・tabを完成版として確定。制作指示は production-v2.json、修正指示は corrections.json、制作記録は PRODUCTION.md。2026-12-23にLINE Creators Marketへ全42枚入稿・審査申請済み。審査待ち、手動販売開始、購入用URL未発行。
 
 [販売ページ用文面と入稿メモ](RELEASE.md) / [完成版ファイル記録](release.json)
 

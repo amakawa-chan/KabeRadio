@@ -45,3 +45,7 @@ Description: 40 colorful everyday stickers featuring Mobuko, Amakawachan and Mob
 - [機械チェック結果](qa/final-check.json) / [明背景1](qa/light-1.png) / [明背景2](qa/light-2.png) / [暗背景1](qa/dark-1.png) / [暗背景2](qa/dark-2.png)
 
 申請用画像の準備完了。登録画面でのプレビュー確認、クリエイター名・コピーライト・販売設定の入力、審査申請は未実施。
+
+## 2026-12-23 申請状況
+
+40枚＋main/tabをLINE Creators Marketへ入稿し、審査申請を完了。管理ID 50520317、審査待ち、190円〜・手動販売開始・AI使用あり。まだ販売開始していないため、購入用URLは未発行。9月28日の記載は当時の制作・申請前状態として保持する。完成版画像は変更なし。

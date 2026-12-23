@@ -1,0 +1,495 @@
+{
+  "title": "合同会社壁ラジ・業務連絡編",
+  "status": "submitted-review-pending",
+  "submission_date": "2026-12-23",
+  "store_url": null,
+  "release_mode": "manual",
+  "count": 40,
+  "items": [
+    {
+      "id": "01",
+      "text": "出社しました",
+      "category": "work-status",
+      "usage": "業務や趣味の連絡：出社しました",
+      "characters": [
+        "モブ子"
+      ],
+      "composition": "社員証風の無地カードをかざし、タイムカードの差込口を斜め近接で見せる",
+      "source": "第5弾正式採用画像（非公開制作資産保全）",
+      "status": "submitted-review-pending"
+    },
+    {
+      "id": "02",
+      "text": "業務連絡です",
+      "category": "work-status",
+      "usage": "業務や趣味の連絡：業務連絡です",
+      "characters": [
+        "モブ美"
+      ],
+      "composition": "白い内線電話の受話器とメモ、顔アップの横顔",
+      "source": "第5弾正式採用画像（非公開制作資産保全）",
+      "status": "submitted-review-pending"
+    },
+    {
+      "id": "03",
+      "text": "受領しました",
+      "category": "work-status",
+      "usage": "業務や趣味の連絡：受領しました",
+      "characters": [
+        "モブ子"
+      ],
+      "composition": "茶封筒と巨大な受付印、斜めの印影",
+      "source": "第5弾正式採用画像（非公開制作資産保全）",
+      "status": "submitted-review-pending"
+    },
+    {
+      "id": "04",
+      "text": "承知しました",
+      "category": "work-status",
+      "usage": "業務や趣味の連絡：承知しました",
+      "characters": [
+        "モブ美"
+      ],
+      "composition": "モブ美の公式顔（眼鏡なし）、チェック入り書類、かっちりとした敬語の返答",
+      "source": "第5弾正式採用画像（非公開制作資産保全）",
+      "status": "submitted-review-pending"
+    },
+    {
+      "id": "05",
+      "text": "ご対応感謝です",
+      "category": "work-status",
+      "usage": "業務や趣味の連絡：ご対応感謝です",
+      "characters": [
+        "モブ子"
+      ],
+      "composition": "お礼の小さな手書き付箋を差し出す",
+      "source": "第5弾正式採用画像（非公開制作資産保全）",
+      "status": "submitted-review-pending"
+    },
+    {
+      "id": "06",
+      "text": "引き継ぎました",
+      "category": "work-status",
+      "usage": "業務や趣味の連絡：引き継ぎました",
+      "characters": [
+        "モブ美"
+      ],
+      "composition": "書類フォルダを相手へ渡す斜め構図",
+      "source": "第5弾正式採用画像（非公開制作資産保全）",
+      "status": "submitted-review-pending"
+    },
+    {
+      "id": "07",
+      "text": "確認中です",
+      "category": "work-status",
+      "usage": "業務や趣味の連絡：確認中です",
+      "characters": [
+        "モブ子"
+      ],
+      "composition": "書類・ルーペ越しに顔の片目を拡大",
+      "source": "第5弾正式採用画像（非公開制作資産保全）",
+      "status": "submitted-review-pending"
+    },
+    {
+      "id": "08",
+      "text": "ご確認ください",
+      "category": "work-status",
+      "usage": "業務や趣味の連絡：ご確認ください",
+      "characters": [
+        "モブ美"
+      ],
+      "composition": "画面手前へクリップボードを大胆に差し出す",
+      "source": "第5弾正式採用画像（非公開制作資産保全）",
+      "status": "submitted-review-pending"
+    },
+    {
+      "id": "09",
+      "text": "対応中です",
+      "category": "work-status",
+      "usage": "業務や趣味の連絡：対応中です",
+      "characters": [
+        "モブ子"
+      ],
+      "composition": "キーボードと目線、斜め上からの作業姿勢",
+      "source": "第5弾正式採用画像（非公開制作資産保全）",
+      "status": "submitted-review-pending"
+    },
+    {
+      "id": "10",
+      "text": "順番に対応します",
+      "category": "work-status",
+      "usage": "業務や趣味の連絡：順番に対応します",
+      "characters": [
+        "モブ美"
+      ],
+      "composition": "番号のない受付トレーに書類を並べる",
+      "source": "第5弾正式採用画像（非公開制作資産保全）",
+      "status": "submitted-review-pending"
+    },
+    {
+      "id": "11",
+      "text": "完了報告です",
+      "category": "work-status",
+      "usage": "業務や趣味の連絡：完了報告です",
+      "characters": [
+        "モブ子"
+      ],
+      "composition": "ファイルに完了印を押す。机と手元の近景",
+      "source": "第5弾正式採用画像（非公開制作資産保全）",
+      "status": "submitted-review-pending"
+    },
+    {
+      "id": "12",
+      "text": "解決しました！",
+      "category": "work-status",
+      "usage": "業務や趣味の連絡：解決しました！",
+      "characters": [
+        "モブ美"
+      ],
+      "composition": "紙のチェックマークを両手で高く掲げる、満面の笑み",
+      "source": "第5弾正式採用画像（非公開制作資産保全）",
+      "status": "submitted-review-pending"
+    },
+    {
+      "id": "13",
+      "text": "共有します",
+      "category": "work-status",
+      "usage": "業務や趣味の連絡：共有します",
+      "characters": [
+        "モブ子"
+      ],
+      "composition": "紙資料が封筒から飛び出す、顔は横",
+      "source": "第5弾正式採用画像（非公開制作資産保全）",
+      "status": "submitted-review-pending"
+    },
+    {
+      "id": "14",
+      "text": "進捗報告",
+      "category": "work-status",
+      "usage": "業務や趣味の連絡：進捗報告",
+      "characters": [
+        "モブ美"
+      ],
+      "composition": "鉛筆で短い棒グラフを指す",
+      "source": "第5弾正式採用画像（非公開制作資産保全）",
+      "status": "submitted-review-pending"
+    },
+    {
+      "id": "15",
+      "text": "お手すきの際に",
+      "category": "work-status",
+      "usage": "業務や趣味の連絡：お手すきの際に",
+      "characters": [
+        "モブ子"
+      ],
+      "composition": "デスクの端から顔を出し付箋をそっと置く",
+      "source": "第5弾正式採用画像（非公開制作資産保全）",
+      "status": "submitted-review-pending"
+    },
+    {
+      "id": "16",
+      "text": "念のため確認",
+      "category": "work-status",
+      "usage": "業務や趣味の連絡：念のため確認",
+      "characters": [
+        "モブ美"
+      ],
+      "composition": "赤鉛筆と資料、眉を上げる",
+      "source": "第5弾正式採用画像（非公開制作資産保全）",
+      "status": "submitted-review-pending"
+    },
+    {
+      "id": "17",
+      "text": "いったん保留で",
+      "category": "work-status",
+      "usage": "業務や趣味の連絡：いったん保留で",
+      "characters": [
+        "モブ美"
+      ],
+      "composition": "未決箱に資料を保留する、静かな真顔",
+      "source": "第5弾正式採用画像（非公開制作資産保全）",
+      "status": "submitted-review-pending"
+    },
+    {
+      "id": "18",
+      "text": "差分確認中",
+      "category": "work-status",
+      "usage": "業務や趣味の連絡：差分確認中",
+      "characters": [
+        "モブ子"
+      ],
+      "composition": "同じ形の2枚の紙の違いを拡大して観察",
+      "source": "第5弾正式採用画像（非公開制作資産保全）",
+      "status": "submitted-review-pending"
+    },
+    {
+      "id": "19",
+      "text": "折り返します",
+      "category": "work-status",
+      "usage": "業務や趣味の連絡：折り返します",
+      "characters": [
+        "モブ子"
+      ],
+      "composition": "ダイヤルのない一般的な電話機に手を添え、時計を指す",
+      "source": "第5弾正式採用画像（非公開制作資産保全）",
+      "status": "submitted-review-pending"
+    },
+    {
+      "id": "20",
+      "text": "定時です",
+      "category": "work-status",
+      "usage": "業務や趣味の連絡：定時です",
+      "characters": [
+        "モブ美"
+      ],
+      "composition": "時計を指してきりっと退勤、バッグを肩に",
+      "source": "第5弾正式採用画像（非公開制作資産保全）",
+      "status": "submitted-review-pending"
+    },
+    {
+      "id": "21",
+      "text": "昼休憩中",
+      "category": "work-status",
+      "usage": "業務や趣味の連絡：昼休憩中",
+      "characters": [
+        "モブ美"
+      ],
+      "composition": "ランチの小さなお弁当、休憩札、顔横向き",
+      "source": "第5弾正式採用画像（非公開制作資産保全）",
+      "status": "submitted-review-pending"
+    },
+    {
+      "id": "22",
+      "text": "打ち合わせ中",
+      "category": "work-status",
+      "usage": "業務や趣味の連絡：打ち合わせ中",
+      "characters": [
+        "モブ子",
+        "モブ美"
+      ],
+      "composition": "机越しの小会議、2人の視線の先に資料",
+      "source": "第5弾正式採用画像（非公開制作資産保全）",
+      "status": "submitted-review-pending"
+    },
+    {
+      "id": "23",
+      "text": "採用です",
+      "category": "production-office",
+      "usage": "業務や趣味の連絡：採用です",
+      "characters": [
+        "あまかわちゃん"
+      ],
+      "composition": "大きな採用印、興奮した笑顔",
+      "source": "第5弾正式採用画像（非公開制作資産保全）",
+      "status": "submitted-review-pending"
+    },
+    {
+      "id": "24",
+      "text": "実装できます？",
+      "category": "production-office",
+      "usage": "業務や趣味の連絡：実装できます？",
+      "characters": [
+        "あまかわちゃん"
+      ],
+      "composition": "ホワイトボードの抽象的スケッチを指す、好奇心満々",
+      "source": "第5弾正式採用画像（非公開制作資産保全）",
+      "status": "submitted-review-pending"
+    },
+    {
+      "id": "25",
+      "text": "一旦、完成",
+      "category": "production-office",
+      "usage": "業務や趣味の連絡：一旦、完成",
+      "characters": [
+        "あまかわちゃん"
+      ],
+      "composition": "ゴールの札を掲げているが別の付箋が覗く",
+      "source": "第5弾正式採用画像（非公開制作資産保全）",
+      "status": "submitted-review-pending"
+    },
+    {
+      "id": "26",
+      "text": "あと一個だけ",
+      "category": "production-office",
+      "usage": "業務や趣味の連絡：あと一個だけ",
+      "characters": [
+        "あまかわちゃん"
+      ],
+      "composition": "一指を立てる、片手の大量付箋、斜めフィッシュアイ",
+      "source": "第5弾正式採用画像（非公開制作資産保全）",
+      "status": "submitted-review-pending"
+    },
+    {
+      "id": "27",
+      "text": "要件どこです？",
+      "category": "production-office",
+      "usage": "業務や趣味の連絡：要件どこです？",
+      "characters": [
+        "モブ美"
+      ],
+      "composition": "空っぽのファイルを逆さにする、ジト目",
+      "source": "第5弾正式採用画像（非公開制作資産保全）",
+      "status": "submitted-review-pending"
+    },
+    {
+      "id": "28",
+      "text": "仕様変更ですか？",
+      "category": "production-office",
+      "usage": "業務や趣味の連絡：仕様変更ですか？",
+      "characters": [
+        "モブ美"
+      ],
+      "composition": "書類が上から次々落ちて目を見開く",
+      "source": "第5弾正式採用画像（非公開制作資産保全）",
+      "status": "submitted-review-pending"
+    },
+    {
+      "id": "29",
+      "text": "仕様書あります？",
+      "category": "production-office",
+      "usage": "業務や趣味の連絡：仕様書あります？",
+      "characters": [
+        "モブ子"
+      ],
+      "composition": "何も書いていないクリップボードを静かに見せる",
+      "source": "第5弾正式採用画像（非公開制作資産保全）",
+      "status": "submitted-review-pending"
+    },
+    {
+      "id": "30",
+      "text": "記録しておきます",
+      "category": "production-office",
+      "usage": "業務や趣味の連絡：記録しておきます",
+      "characters": [
+        "モブ子"
+      ],
+      "composition": "古風な記録用ノートを開く、顔とペン先の対角",
+      "source": "第5弾正式採用画像（非公開制作資産保全）",
+      "status": "submitted-review-pending"
+    },
+    {
+      "id": "31",
+      "text": "仕様が増えました",
+      "category": "production-office",
+      "usage": "業務や趣味の連絡：仕様が増えました",
+      "characters": [
+        "モブ子"
+      ],
+      "composition": "ファイルの山の横、平然としている",
+      "source": "第5弾正式採用画像（非公開制作資産保全）",
+      "status": "submitted-review-pending"
+    },
+    {
+      "id": "32",
+      "text": "聞いてません！",
+      "category": "production-office",
+      "usage": "業務や趣味の連絡：聞いてません！",
+      "characters": [
+        "モブ美"
+      ],
+      "composition": "受話器からの驚き、斜め吹き出し",
+      "source": "第5弾正式採用画像（非公開制作資産保全）",
+      "status": "submitted-review-pending"
+    },
+    {
+      "id": "33",
+      "text": "案件増加中",
+      "category": "production-office",
+      "usage": "業務や趣味の連絡：案件増加中",
+      "characters": [
+        "モブ子",
+        "モブ美"
+      ],
+      "composition": "付箋に囲まれ、2人の温度差が明瞭",
+      "source": "第5弾正式採用画像（非公開制作資産保全）",
+      "status": "submitted-review-pending"
+    },
+    {
+      "id": "34",
+      "text": "異議あり！",
+      "category": "production-office",
+      "usage": "業務や趣味の連絡：異議あり！",
+      "characters": [
+        "モブ美"
+      ],
+      "composition": "会議中にすっと手を上げる、ビシッとした対角構図",
+      "source": "第5弾正式採用画像（非公開制作資産保全）",
+      "status": "submitted-review-pending"
+    },
+    {
+      "id": "35",
+      "text": "ナレッジに追加",
+      "category": "production-office",
+      "usage": "業務や趣味の連絡：ナレッジに追加",
+      "characters": [
+        "モブ子"
+      ],
+      "composition": "索引のついた書類バインダーに収める",
+      "source": "第5弾正式採用画像（非公開制作資産保全）",
+      "status": "submitted-review-pending"
+    },
+    {
+      "id": "36",
+      "text": "再発です",
+      "category": "production-office",
+      "usage": "業務や趣味の連絡：再発です",
+      "characters": [
+        "モブ美"
+      ],
+      "composition": "額を押さえつつ大きい朱色の再発スタンプ、画面手前",
+      "source": "第5弾正式採用画像（非公開制作資産保全）",
+      "status": "submitted-review-pending"
+    },
+    {
+      "id": "37",
+      "text": "検証用です",
+      "category": "production-office",
+      "usage": "業務や趣味の連絡：検証用です",
+      "characters": [
+        "あまかわちゃん"
+      ],
+      "composition": "試作機と無地の試験タグを示してニヤリ",
+      "source": "第5弾正式採用画像（非公開制作資産保全）",
+      "status": "submitted-review-pending"
+    },
+    {
+      "id": "38",
+      "text": "本日も通常運転",
+      "category": "production-office",
+      "usage": "業務や趣味の連絡：本日も通常運転",
+      "characters": [
+        "モブ子",
+        "モブ美"
+      ],
+      "composition": "社内メモの縁から2人が顔を出す、平然と疲弊の温度差",
+      "source": "第5弾正式採用画像（非公開制作資産保全）",
+      "status": "submitted-review-pending"
+    },
+    {
+      "id": "39",
+      "text": "検収完了",
+      "category": "production-office",
+      "usage": "業務や趣味の連絡：検収完了",
+      "characters": [
+        "モブ子"
+      ],
+      "composition": "完成書類に最終チェック、満足顔",
+      "source": "第5弾正式採用画像（非公開制作資産保全）",
+      "status": "submitted-review-pending"
+    },
+    {
+      "id": "40",
+      "text": "本日の議事録です",
+      "category": "production-office",
+      "usage": "業務や趣味の連絡：本日の議事録です",
+      "characters": [
+        "モブ子",
+        "モブ美",
+        "あまかわちゃん"
+      ],
+      "composition": "三人で机から大きな議事録を掲げる、片方の追加付箋",
+      "source": "第5弾正式採用画像（非公開制作資産保全）",
+      "status": "submitted-review-pending"
+    }
+  ]
+}
