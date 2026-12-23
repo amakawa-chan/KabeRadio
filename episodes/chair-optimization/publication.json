@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 2,
+  "status": "uploaded",
+  "generation": {
+    "status": "generated",
+    "video": "youtube-normalized-v1.mp4",
+    "sha256": "e4560c81b770f2473320052f460af9a3d7a3a394a45be4ca0e18d9d91e97a3d7",
+    "generatedAt": "2026-12-23T08:25:09.232031+00:00",
+    "sourceSha256": "0f39466ab56995ef8d6b6295a6ef666e575a52c5d3dceb97c6c9a82125c0ca06",
+    "scriptSha256": "0f39466ab56995ef8d6b6295a6ef666e575a52c5d3dceb97c6c9a82125c0ca06",
+    "sourceMatchesGitHub": true
+  },
+  "youtube": {
+    "videoId": "QJt4gziQzxc",
+    "url": "https://www.youtube.com/watch?v=QJt4gziQzxc",
+    "actualPrivacy": "public",
+    "status": "uploaded",
+    "uploadedAt": "2026-12-23T08:27:57.709557+00:00",
+    "sha256": "e4560c81b770f2473320052f460af9a3d7a3a394a45be4ca0e18d9d91e97a3d7",
+    "verification": "upload-record-only"
+  },
+  "updatedAt": "2026-12-23T08:28:08.938882+00:00"
+}
