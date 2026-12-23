@@ -1,6 +1,19 @@
 [
  {
   "schemaVersion": 1,
+  "episodeKey": "chair-optimization",
+  "episodeNumber": null,
+  "title": "椅子が壊れたので、最適解を考え直す",
+  "description": "六年ほど使ったリビングのシェルチェアが壊れ、買い直しを考えることになりました。家と会社の椅子で感じる相性の話から、いつの間にか道具を自分向けに仕立てる話へ移っていきます。",
+  "prText": null,
+  "introAudio": null,
+  "youtubeUrl": "https://www.youtube.com/watch?v=QJt4gziQzxc",
+  "spotifyUrl": null,
+  "noteUrl": "https://amakawa-chan.github.io/KabeRadio/notes/chair-optimization/",
+  "publishedAt": "2026-12-23T08:27:57.709557+00:00"
+ },
+ {
+  "schemaVersion": 1,
   "episodeKey": "music-before-genres",
   "episodeNumber": 52,
   "title": "私たちはいつから音楽をカテゴライズして聴くようになったのか",
