@@ -1,6 +1,19 @@
 window.EPISODE_INDEX = [
  {
   "schemaVersion": 1,
+  "episodeKey": "popn-pc-became-playground",
+  "episodeNumber": null,
+  "title": "ミニPCを買っただけなのに。―2026年総決算",
+  "description": "ポップンを遊ぶためのミニPCを買っただけのはずが、気づけば壁ラジ、AI開発、日常の仕組みへ。購入前から続く思考の遊び、夏の技術的転換、秋冬の制作運用までを、モブ子とモブ美が交代で振り返る2026年の年末特別回。",
+  "prText": null,
+  "introAudio": null,
+  "youtubeUrl": "https://www.youtube.com/watch?v=UvXHixosuew",
+  "spotifyUrl": null,
+  "noteUrl": "https://amakawa-chan.github.io/KabeRadio/notes/popn-pc-became-playground/",
+  "publishedAt": "2026-12-23T11:36:57.753378+00:00"
+ },
+ {
+  "schemaVersion": 1,
   "episodeKey": "chair-optimization",
   "episodeNumber": null,
   "title": "椅子が壊れたので、最適解を考え直す",
