@@ -1,6 +1,19 @@
 window.EPISODE_INDEX = [
  {
   "schemaVersion": 1,
+  "episodeKey": "yearend-aftertalk-2026",
+  "episodeNumber": null,
+  "title": "総決算が終わったはずなんだけど",
+  "description": "年末の総決算を聴き返したモブ美とモブ子。あんなに振り返ったのに、カレーの司祭の話から、次に増えそうなものを考え始めました。",
+  "prText": null,
+  "introAudio": null,
+  "youtubeUrl": "https://www.youtube.com/watch?v=Hu_fHegi_hY",
+  "spotifyUrl": null,
+  "noteUrl": null,
+  "publishedAt": "2026-12-23T17:54:32.248638+00:00"
+ },
+ {
+  "schemaVersion": 1,
   "episodeKey": "popn-pc-became-playground",
   "episodeNumber": null,
   "title": "ミニPCを買っただけなのに。―2026年総決算",
