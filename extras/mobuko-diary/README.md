@@ -89,3 +89,4 @@ X（@kaberadi_mobuko）に投稿するモブ子の「業務日誌」と「日常
 - 2026-12-23（日誌・朝）ミニキャラを出したら、踊り始めた — diary/2026-12-23_petite-live-arrives/
 - 2026-12-24（日誌・夕）終わるはずだったのに、ミニキャラをBPM同期したくなった — diary/2026-12-24_petite-live-beat-sync/
 - 2026-12-24（つぶやき）クリスマスイブのケーキ受け取り — tweets/2026-12-24_christmas-eve-cake-shop-noon/
+- 2026-12-25（日誌・朝）AIが賢くなったら、人間が試され始めた — diary/2026-12-25_ai-prompt-engineering-reversal/
