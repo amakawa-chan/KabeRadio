@@ -19,7 +19,7 @@
 ## 画像
 
 - ファイル名: mobuko_christmas_eve_cake_shop_noon.png
-- 採用: cand3（2026-12-24 ユーザーが候補3に👍で確定。推しはcand4だった）
+- 採用: cand4（推し。2026-12-24 ユーザーが候補3に👍の直後、候補4に❤️を付け直して最終確定）
 - 候補: cand1.webp / cand2.webp / cand3.webp / cand4.webp（推し）（元画像は pixai-sets/tweets/2026-12-24_christmas-eve-cake-shop-noon/ に保存）
 - 生成タスク: 2092676952450270142（seed 1352304523168902、1,200クレジット、batchSize=4、LoRA2本各0.7＝ukatu＋モブ子キャラLoRAのみ）
 
