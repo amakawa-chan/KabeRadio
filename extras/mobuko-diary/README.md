@@ -87,3 +87,4 @@ X（@kaberadi_mobuko）に投稿するモブ子の「業務日誌」と「日常
 - 2026-12-22（日誌・朝）終わらない部室 — diary/2026-12-22_endless-clubroom/
 - 2026-12-22（日誌・夕）壁ラジ、また機能が増えました — diary/2026-12-22_wallradio-feature-update-eyecatch-stickers/
 - 2026-12-23（日誌・朝）ミニキャラを出したら、踊り始めた — diary/2026-12-23_petite-live-arrives/
+- 2026-12-24（日誌・夕）終わるはずだったのに、ミニキャラをBPM同期したくなった — diary/2026-12-24_petite-live-beat-sync/
