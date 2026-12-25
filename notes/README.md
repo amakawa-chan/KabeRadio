@@ -1,5 +1,7 @@
 # 制作ノート
 
+- [AI is DORAEMON](https://amakawa-chan.github.io/KabeRadio/notes/ai-is-doraemon/)
+
 - [ミニPCを買っただけなのに。](https://amakawa-chan.github.io/KabeRadio/notes/popn-pc-became-playground/)
 
 - [椅子が壊れたので、最適解を考え直す](https://amakawa-chan.github.io/KabeRadio/notes/chair-optimization/)
