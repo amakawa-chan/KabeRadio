@@ -91,3 +91,4 @@ X（@kaberadi_mobuko）に投稿するモブ子の「業務日誌」と「日常
 - 2026-12-24（つぶやき）クリスマスイブのケーキ受け取り — tweets/2026-12-24_christmas-eve-cake-shop-noon/
 - 2026-12-25（日誌・朝）AIが賢くなったら、人間が試され始めた — diary/2026-12-25_ai-prompt-engineering-reversal/
 - 2026-12-25（日誌・夕）一度だけ作って、あとは届ける — diary/2026-12-25_remote-production-mvp-introduction/
+- 2026-12-26（日誌・朝）ところで、この人何してるんですか？ — diary/2026-12-26_kono-hito-nani/
