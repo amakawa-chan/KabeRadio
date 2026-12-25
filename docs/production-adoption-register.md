@@ -18,6 +18,6 @@
 
 |ID・対象|状態と参照|採用を提案する条件・代償|次に判断する時点・合格条件|
 |---|---|---|---|
-|KR-ADOPT-01 本編の先見せOP|単体の先行実装済み。通常レンダーに自動挿入されない。[先見せの仕様](shorts-script-contract-v1.md#本編先見せ任意採用版-v1) / [単体ツール](https://github.com/amakawa-chan/amakawachan-assistant/blob/0884097/Radio/tools/kaberadio-teaser/README.md) / [DEV-0112](https://github.com/amakawa-chan/development-knowledge/blob/main/cases/dev-0112-kaberadio-teaser-omitted-from-release.md)|同じ回から自然な掛け合いが取れ、導入のテンポが良くなる場合に提案。適切な返しがない、または先に見せると話の流れが壊れるなら見送り。採用には候補の試聴と手動の合成・再確認が必要。|次の新規本編の構成・切り抜き候補が出た時点で判断。採用時は完成版の先見せ→本編、音とタイトル、旧OPとの二重挿入なしを確認し、投稿ファイルと照合。2026-12-20時点で次回の採否は未決定。|
+|KR-ADOPT-01 本編の先見せOP|単体の先行実装済み。通常レンダーに自動挿入されない。[先見せの仕様](shorts-script-contract-v1.md#本編先見せ任意採用版-v1) / [単体ツール](https://github.com/amakawa-chan/amakawachan-assistant/blob/0884097/Radio/tools/kaberadio-teaser/README.md) / [DEV-0112](https://github.com/amakawa-chan/development-knowledge/blob/main/cases/dev-0112-kaberadio-teaser-omitted-from-release.md)|同じ回から自然な掛け合いが取れ、導入のテンポが良くなる場合に提案。適切な返しがない、または先に見せると話の流れが壊れるなら見送り。採用には候補の試聴と手動の合成・再確認が必要。|次の新規本編の構成・切り抜き候補が出た時点で判断。採用時は完成版の先見せ→本編、音とタイトル、旧OPとの二重挿入なしを確認し、投稿ファイルと照合。2026-12-26：新年回 [AI is DORAEMON](../episodes/ai-is-doraemon/) では、冒頭の一往復だけを使う先見せを採用（実音声抽出・合成・公開ファイル照合は未実施）。|
 
 この台帳は新規制作の判断用。既に公開・予約した作品は、別途依頼がなければ変更しない。

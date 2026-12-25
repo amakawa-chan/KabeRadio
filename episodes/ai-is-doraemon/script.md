@@ -10,6 +10,19 @@
     "selectedClipIds": [],
     "clips": [
       {
+        "id": "yaa-cold-open",
+        "title": "言いたかっただけ",
+        "displayTitle": "言いたかった\nだけ",
+        "startTurn": 1,
+        "endTurn": 4,
+        "hook": "唐突な掛け声から始まる新年回",
+        "point": "タイトルを思いついただけの会話が、モブ子の素朴なツッコミに着地する",
+        "targetDuration": 17,
+        "platforms": [
+          "youtube-shorts"
+        ]
+      },
+      {
         "id": "outside-awareness",
         "title": "夢にもなっていなかった",
         "displayTitle": "夢にもなって\nいなかった",
@@ -43,19 +56,6 @@
         "endTurn": 45,
         "hook": "成果物を褒められる機会が増えた",
         "point": "謙遜ではなく実装はAIという実感",
-        "targetDuration": 20,
-        "platforms": [
-          "youtube-shorts"
-        ]
-      },
-      {
-        "id": "worked",
-        "title": "おー、動いたやん",
-        "displayTitle": "おー、動いた\nやん",
-        "startTurn": 51,
-        "endTurn": 54,
-        "hook": "苦労してコードが動いた瞬間の感動",
-        "point": "現在はあっさりした反応に",
         "targetDuration": 20,
         "platforms": [
           "youtube-shorts"
