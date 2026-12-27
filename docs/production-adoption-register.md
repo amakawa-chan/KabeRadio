@@ -20,4 +20,6 @@
 |---|---|---|---|
 |KR-ADOPT-01 本編の先見せOP|単体の先行実装済み。通常レンダーに自動挿入されない。[先見せの仕様](shorts-script-contract-v1.md#本編先見せ任意採用版-v1) / [単体ツール](https://github.com/amakawa-chan/amakawachan-assistant/blob/0884097/Radio/tools/kaberadio-teaser/README.md) / [DEV-0112](https://github.com/amakawa-chan/development-knowledge/blob/main/cases/dev-0112-kaberadio-teaser-omitted-from-release.md)|同じ回から自然な掛け合いが取れ、導入のテンポが良くなる場合に提案。適切な返しがない、または先に見せると話の流れが壊れるなら見送り。採用には候補の試聴と手動の合成・再確認が必要。|次の新規本編の構成・切り抜き候補が出た時点で判断。採用時は完成版の先見せ→本編、音とタイトル、旧OPとの二重挿入なしを確認し、投稿ファイルと照合。2026-12-26：新年回 [AI is DORAEMON](../episodes/ai-is-doraemon/) では、冒頭の一往復だけを使う先見せを採用（実音声抽出・合成・公開ファイル照合は未実施）。|
 
+|KR-ADOPT-02 Shorts／アーカイブス vNext 冒頭導入・3 family|単体試作・隔離先行実装済み。 [Runtime #130](https://github.com/amakawa-chan/amakawachan-assistant/issues/130)・[Shorts台本契約](shorts-script-contract-v1.md)・[アーカイブス台本契約](archives-script-contract-v1.md)。旧POPは現行。|新規の台本は `hookQuote` / `hookRole` を準備。実発話から短い導入、単独話者の見せ方、BGMなし冒頭→通常速度本文、3デザイン循環で変化。ただし元音声・字幕マスク・話者位置の確認が必要。|新規短尺の台本設計時に判断。隔離環境で6パターン・GUI・聴感・素材hash・音量・導入/復帰/CTAをレビューし、本人の採用確認後のみ通常工程へ。制作申し送りでvNext希望／legacy／保留の理由。指定済みの回に旧POPを無断適用しない。|
+
 この台帳は新規制作の判断用。既に公開・予約した作品は、別途依頼がなければ変更しない。
