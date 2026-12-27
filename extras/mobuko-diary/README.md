@@ -94,3 +94,4 @@ X（@kaberadi_mobuko）に投稿するモブ子の「業務日誌」と「日常
 - 2026-12-26（日誌・朝）ところで、この人何してるんですか？ — diary/2026-12-26_kono-hito-nani/
 - 2026-12-26（日誌・夕）それ、本人に聞かれますよ（アフタートーク） — diary/2026-12-26_sore-honnin-ni-kikaremasu/
 - 2026-12-27（日誌・朝）こうして深夜の壁打ちは終わらない — diary/2026-12-27_koushite-shinya-no-kabeuchi-wa-owaranai/
+- 2026-12-27（日誌・夕）LINEスタンプ第1弾、完成 — diary/2026-12-27_line-stickers-vol1-complete/
