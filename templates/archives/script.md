@@ -11,7 +11,9 @@
     "sourceYouTubeVideoId": "",
     "sourceYouTubeUrl": "",
     "renderPreset": "archives-speaker-follow",
-    "cta": "blur-related-video"
+    "cta": "blur-related-video",
+    "hookQuote": "どう。",
+    "hookRole": "Host"
   }
 }
 ---
