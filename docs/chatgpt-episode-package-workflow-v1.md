@@ -27,6 +27,7 @@ Repositoryへ書き込める環境では、ユーザーが「台本を書いて�
 
 新しい台本には [Shorts台本契約](shorts-script-contract-v1.md) に沿ったJSON Front Matterを付けます。
 本文完成後に0〜6件の候補を選び、通常回では原則6件を目標にTurn番号・短い見出しを確認します。候補なしも正常です。
+台本化の工程で、各候補の開始発話の実字幕を1〜40文字の連続した引用として `hookQuote`、同じ開始発話の `Host` または `Guest` を `hookRole` に指定し、短い導入から会話が自然につながることを確認します。`hook` は選定理由のメモであり、引用とは別です。冒頭の新形式vNext準備はChatGPTの台本化段階で行い、採用・レンダー・公開は別工程とします。既定のRuntime・予約済み本編は変更しません。
 ローカル動画生成の対象は `selectedClipIds` で指定します。候補だけでは自動採用しません。
 この設定は `script.md` に含め、4つ目のファイルや環境設定をPackageへ追加しません。
 
@@ -73,12 +74,12 @@ noteへの公開処理、Credential、Cookie、非公開APIやブラウザ自動
 
 ### 通常のChatGPT
 
-1. `prompts/chatgpt-episode-package-v1.md`をコピーして送信
+1. 最新の `prompts/chatgpt-episode-package-v1.md` を読み込む（Repositoryにアクセスできなければコピーして送信）。既に会話内に古い版があっても最新の台本契約を優先
 2. その後へ元ログを貼り付ける
 3. 出力されたepisode keyと3ファイルを同じdirectoryへ保存
 4. `episodes/README.md` のEpisode一覧へ新しいEpisodeを追加
 5. note companion対象なら3ファイルを`notes/<episode-key>/`へ保存し、Episode READMEと制作ノート一覧のリンクも反映
-6. `production.json`がJSONとして開けることを確認
+6. `production.json`と`script.md`先頭のJSON Front Matterが有効であることを確認。各候補のTurn番号・`hookQuote`原文・`hookRole`・見出しを本文と照合し、制作申し送りの先見せOPとShorts形式を確認
 7. GitHubへcommitする前に、タイトル、事実関係、公開してよい内容を人が確認
 
 ### Repositoryへ書き込めるChatGPT／Codex
@@ -182,6 +183,8 @@ MVPではWorkerがGit commit／pushを行わないため、GitHubの`ready`とM6
 - 発話対象は`## 本編`以降にある
 - 見出しは`### Host`、`### Guest`、必要時だけ`### Host + Guest`
 - 1 Turnが長すぎず、TTSで読める口語になっている
+- `radioProduction.clips`は0〜6件（通常6件）、開始・終了Turnは本文と一致し、`hookQuote` と `hookRole` が開始発話と一致。候補だけでは公開許可ではない
+- 制作申し送りに本編先見せOPとShorts新形式の採否・理由がある
 - `production.json`はコメントなしの有効なJSON
 - `episodes/README.md` のEpisode一覧に新しいEpisodeが追加されている
 - note companionを作った場合、Episode READMEにその回の制作ノート公開リンクがある
