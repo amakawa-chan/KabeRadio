@@ -97,3 +97,4 @@ X（@kaberadi_mobuko）に投稿するモブ子の「業務日誌」と「日常
 - 2026-12-27（日誌・夕）LINEスタンプ第1弾、完成 — diary/2026-12-27_line-stickers-vol1-complete/
 - 2026-12-28（日誌・朝）なんか今日、違わない？ — diary/2026-12-28_nanka-kyou-chigawanai/
 - 2026-12-28（つぶやき）和菓子屋でお正月の上生菓子 — tweets/2026-12-28_wagashi-newyear-noon/
+- 2026-12-28（日誌・夕）蝶々は短命なのか、人間が長生きすぎるのか？ — diary/2026-12-28_butterfly-lifespan-human-longevity/
