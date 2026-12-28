@@ -96,3 +96,4 @@ X（@kaberadi_mobuko）に投稿するモブ子の「業務日誌」と「日常
 - 2026-12-27（日誌・朝）こうして深夜の壁打ちは終わらない — diary/2026-12-27_koushite-shinya-no-kabeuchi-wa-owaranai/
 - 2026-12-27（日誌・夕）LINEスタンプ第1弾、完成 — diary/2026-12-27_line-stickers-vol1-complete/
 - 2026-12-28（日誌・朝）なんか今日、違わない？ — diary/2026-12-28_nanka-kyou-chigawanai/
+- 2026-12-28（つぶやき）和菓子屋でお正月の上生菓子 — tweets/2026-12-28_wagashi-newyear-noon/
