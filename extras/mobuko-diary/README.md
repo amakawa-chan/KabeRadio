@@ -101,3 +101,4 @@ X（@kaberadi_mobuko）に投稿するモブ子の「業務日誌」と「日常
 - 2026-12-29（日誌・朝）忘れる自由を失いつつあるのか？ — diary/2026-12-29_freedom-to-forget/
 - 2026-12-29（つぶやき）おせちの買い出しで両手いっぱい — tweets/2026-12-29_yearend-grocery-walk-noon/
 - 2026-12-29（日誌・夕）サンタを着たのに誰も突っ込まなかった — diary/2026-12-29_santa-without-reactions/
+- 2026-12-30（日誌・朝）速さを手に入れたあまかわちゃん — diary/2026-12-30_speed-acquired-amakawachan/
