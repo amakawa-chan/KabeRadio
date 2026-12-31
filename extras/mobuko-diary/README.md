@@ -104,3 +104,4 @@ X（@kaberadi_mobuko）に投稿するモブ子の「業務日誌」と「日常
 - 2026-12-30（日誌・朝）速さを手に入れたあまかわちゃん — diary/2026-12-30_speed-acquired-amakawachan/
 - 2026-12-30（日誌・夕）SNSを見るたびに、勝手にダウトを始めてしまう — diary/2026-12-30_sns-monetization-doubt/
 - 2026-12-31（日誌・朝）楽しみだったはずが、いつの間にか仕事になる — diary/2026-12-31_mobumi-guest-why-everything-becomes-project/
+- 2026-12-31（日誌・夕）意志ある暴走 — diary/2026-12-31_intentional-rampage/
