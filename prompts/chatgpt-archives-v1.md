@@ -15,6 +15,10 @@
 
 Radioアプリ内にAI処理を追加したり、RadioからGitHubの台本生成を呼び出したりする必要はありません。映像の抽選素材、短尺アイキャッチ、話者追従、終端ブラーCTAはRuntimeに任せます。
 
+## 旧本編MP4を再利用する別工程
+
+元本編の映像を再利用する短尺制作が明示される場合は [話者画角 v1](../docs/old-source-short-framing-v1.md) を次回から採用する。通常の独立台本再生成とは別工程。既存動画には遡及しない。
+
 ## 保存・読込の運用
 
 正本はKabeRadioのGitHub既定ブランチの `archives/` 配下です。通常は `archives/YYYYMMDD/` に最大3本。同日追加で既存フォルダが満杯、または4本以上の依頼なら、既存台本を上書きせず `archives/batches/YYYYMMDD-NN/archives/YYYYMMDD/` に1〜3本ずつ分けます。NNは既存と重複しない連番です。制作日は日本時間、IDは既存と重複させません。

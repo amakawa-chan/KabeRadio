@@ -22,4 +22,6 @@
 
 |KR-ADOPT-02 Shorts／アーカイブス vNext 冒頭導入・3 family|単体試作・隔離先行実装済み。 [Runtime #130](https://github.com/amakawa-chan/amakawachan-assistant/issues/130)・[Shorts台本契約](shorts-script-contract-v1.md)・[アーカイブス台本契約](archives-script-contract-v1.md)。旧POPは現行。|新規の台本は `hookQuote` / `hookRole` を準備。実発話から短い導入、単独話者の見せ方、BGMなし冒頭→通常速度本文、3デザイン循環で変化。ただし元音声・字幕マスク・話者位置の確認が必要。|新規短尺の台本設計時に判断。隔離環境で6パターン・GUI・聴感・素材hash・音量・導入/復帰/CTAをレビューし、本人の採用確認後のみ通常工程へ。制作申し送りでvNext希望／legacy／保留の理由。指定済みの回に旧POPを無断適用しない。|
 
+|KR-ADOPT-03 旧本編MP4の話者画角|2026-12-31ユーザー採用、単体実素材試作済み。[話者画角v1](old-source-short-framing-v1.md)|既知レイアウトのみログマスク・肩/胸元を残す。新素材・レイヤー合成は対象外。|次回の元MP4切り抜きで適用し完成動画を確認。既公開・予約は変更しない。|
+
 この台帳は新規制作の判断用。既に公開・予約した作品は、別途依頼がなければ変更しない。
